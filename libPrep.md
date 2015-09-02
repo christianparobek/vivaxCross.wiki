@@ -1,0 +1,4 @@
+#####2015-09-02
+Earlier this year, Eric sheared all volume from all of the WGA samples from the cross. We were going for capturing the SNP, so we sheared to ~175, which is shorter than we'd like now but that's what we're stuck with. Sandra ran tapestation on a couple of the samples today and we have roughly 1/3 the cmc of DNA that Eric put into the shearing rxn. So we're going to prep 30uL of each sample (supplement with 20uL H20). This will put us in the ~500ng range.
+
+On first day, must go from end repair -> post ligation cleanup. We'll use 5uL of 15uM Bioo adapter... however, the Bioo adapters are at 25uL, so we can get away with 3uL of each adapter.
